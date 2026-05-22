@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DocFlow — Datenschutzerklärung / Privacy Policy" />
+    <title>DocFlow — Datenschutz &amp; Privacy</title>
+    <style>
+        :root {
+            --primary: #1A1A1F;
+            --bg: #FFFFFF;
+            --surface: #F5F5F3;
+            --text: #0F0F12;
+            --muted: #55555C;
+            --border: #D8D8D4;
+            --accent: #14524B;
+        }
+
+        * { box-sizing: border-box; }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            max-width: 760px;
+            margin: 0 auto;
+            padding: 32px 24px 64px;
+        }
+
+        header {
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 20px;
+            margin-bottom: 32px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .brand {
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+        }
+
+        .lang-toggle {
+            display: inline-flex;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+
+        .lang-toggle button {
+            background: transparent;
+            color: var(--muted);
+            border: none;
+            padding: 8px 14px;
+            font-size: 13px;
+            font-weight: 600;
+            cursor: pointer;
+            font-family: inherit;
+            transition: all 0.15s ease;
+        }
+
+        .lang-toggle button.active {
+            background: var(--primary);
+            color: #fff;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            margin: 0 0 8px;
+            color: var(--primary);
+            letter-spacing: -0.5px;
+        }
+
+        .intro {
+            color: var(--muted);
+            font-size: 15px;
+            margin-bottom: 36px;
+        }
+
+        h2 {
+            font-size: 20px;
+            font-weight: 600;
+            margin: 36px 0 14px;
+            color: var(--primary);
+            letter-spacing: -0.2px;
+        }
+
+        p {
+            margin: 0 0 14px;
+            font-size: 16px;
+            color: var(--text);
+        }
+
+        ul {
+            margin: 8px 0 16px;
+            padding-left: 22px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
+
+        .footer-note {
+            margin-top: 48px;
+            padding-top: 20px;
+            border-top: 1px solid var(--border);
+            color: var(--muted);
+            font-size: 13px;
+        }
+
+        a {
+            color: var(--accent);
+            text-decoration: none;
+            border-bottom: 1px dotted var(--accent);
+        }
+
+        a:hover {
+            border-bottom-style: solid;
+        }
+
+        .hidden { display: none; }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 26px; }
+            h2 { font-size: 18px; }
+            .container { padding: 20px 18px 48px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="brand">DocFlow</div>
+            <div class="lang-toggle" role="tablist">
+                <button id="btn-de" class="active" onclick="switchLang('de')" role="tab" aria-selected="true">DE</button>
+                <button id="btn-en" onclick="switchLang('en')" role="tab" aria-selected="false">EN</button>
+            </div>
+        </header>
+
+        <!-- ====================== DEUTSCH ====================== -->
+        <main id="lang-de">
+            <h1>Datenschutzerklärung</h1>
+            <p class="intro">
+                Diese Erklärung beschreibt, welche personenbezogenen Daten DocFlow verarbeitet und welche Rechte dir nach DSGVO zustehen. Stand: Mai 2026.
+            </p>
+
+            <h2>1. Verantwortlicher</h2>
+            <p>
+                Verantwortlich für die Datenverarbeitung im Rahmen dieser App ist der Anbieter (Kontaktdaten siehe Impressum im Play-Store-Listing).
+                Bei Fragen zum Datenschutz wende dich bitte an die im Impressum genannte E-Mail-Adresse.
+            </p>
+
+            <h2>2. Welche Daten werden verarbeitet?</h2>
+            <p>DocFlow verarbeitet folgende Daten, die du selbst eingibst oder bereitstellst:</p>
+            <ul>
+                <li>Inhalte gescannter Dokumente (Bild oder PDF) — werden lokal auf deinem Gerät gespeichert.</li>
+                <li>Der per OCR erkannte Text der Dokumente — wird zur KI-Analyse an unseren Dienstleister Claude (Anthropic) übertragen.</li>
+                <li>Beim Scam-Check zusätzlich: das Originalbild des Dokuments — wird ebenfalls an Anthropic übertragen.</li>
+                <li>Anonyme Nutzungsdaten (z. B. App-Abstürze) wenn Firebase Analytics aktiviert wird.</li>
+                <li>Kauf-Informationen (Credit-Käufe) werden ausschließlich über Google Play Billing abgewickelt — DocFlow erhält dabei keine Zahlungsdaten.</li>
+            </ul>
+
+            <h2>3. Zwecke und Rechtsgrundlagen</h2>
+            <ul>
+                <li>Erbringung des Dienstes (KI-gestützte Analyse, Scam-Erkennung): Art. 6 Abs. 1 lit. b DSGVO (Vertragserfüllung).</li>
+                <li>Lokale Speicherung deiner Analyseergebnisse: Art. 6 Abs. 1 lit. b DSGVO.</li>
+                <li>Abwicklung von In-App-Käufen: Art. 6 Abs. 1 lit. b DSGVO.</li>
+                <li>Technische Stabilität und Fehleranalyse: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse).</li>
+            </ul>
+
+            <h2>4. Auftragsverarbeiter und Drittlandübermittlung</h2>
+            <p>DocFlow setzt folgende Auftragsverarbeiter ein:</p>
+            <ul>
+                <li>
+                    <strong>Anthropic PBC, USA</strong> — KI-Analyse der Dokumenttexte und (beim Scam-Check) der Originalbilder.
+                    Übermittelt werden ausschließlich die für die Analyse nötigen Daten. Nach Abschluss der Analyse werden die Daten bei Anthropic nicht dauerhaft gespeichert.
+                </li>
+                <li>
+                    <strong>Google Ireland Ltd. / Google LLC, USA</strong> — Firebase Cloud Functions (Hosting der KI-Schnittstelle, Region europe-west1) und Google Play Billing.
+                </li>
+            </ul>
+            <p>
+                Für Übermittlungen in die USA stützen wir uns auf die Standardvertragsklauseln (Art. 46 Abs. 2 lit. c DSGVO). Beide Anbieter sind unter dem EU-US Data Privacy Framework zertifiziert.
+            </p>
+
+            <h2>5. Speicherort und Speicherdauer</h2>
+            <ul>
+                <li>Deine gescannten Dokumente, Analyseergebnisse, Scam-Prüfungen und Credits werden ausschließlich lokal auf deinem Gerät gespeichert (App-Sandbox). Sie sind für andere Apps nicht zugänglich.</li>
+                <li>Bei Deinstallation der App werden alle lokal gespeicherten Daten unwiderruflich gelöscht.</li>
+                <li>Bei den Cloud Functions werden Anfragen nicht dauerhaft gespeichert. Nur kurzzeitige Logs (Fehler, Timing) werden aus technischen Gründen erstellt und nach 30 Tagen gelöscht.</li>
+            </ul>
+
+            <h2>6. Deine Rechte</h2>
+            <p>Du hast jederzeit das Recht auf:</p>
+            <ul>
+                <li>Auskunft (Art. 15 DSGVO)</li>
+                <li>Berichtigung (Art. 16 DSGVO)</li>
+                <li>Löschung (Art. 17 DSGVO) — durch Deinstallation der App entfernst du alle lokal gespeicherten Daten</li>
+                <li>Einschränkung der Verarbeitung (Art. 18 DSGVO)</li>
+                <li>Datenübertragbarkeit (Art. 20 DSGVO)</li>
+                <li>Widerspruch (Art. 21 DSGVO)</li>
+            </ul>
+            <p>Du hast außerdem das Recht, dich bei einer Datenschutz-Aufsichtsbehörde zu beschweren (Art. 77 DSGVO).</p>
+
+            <h2>7. Sicherheit</h2>
+            <p>
+                DocFlow nutzt für die Übertragung an Cloud Functions ausschließlich TLS-verschlüsselte Verbindungen (HTTPS). Lokal gespeicherte Daten liegen in der App-Sandbox und sind nur durch DocFlow zugänglich. Trotz aller Vorkehrungen ist eine 100 %-ige Sicherheit der Datenübertragung im Internet nicht möglich.
+            </p>
+
+            <h2>8. Wichtige Hinweise zur Nutzung</h2>
+            <p>DocFlow erstellt automatisierte Analysen mit Hilfe künstlicher Intelligenz. Alle ausgegebenen Informationen, einschließlich:</p>
+            <ul>
+                <li>Dokumentenanalysen, Zusammenfassungen, Fristen und Risikoeinschätzungen,</li>
+                <li>Scam-/Phishing-Warnungen und Wahrscheinlichkeitsangaben,</li>
+                <li>Empfohlene Handlungsschritte und Musterantworten,</li>
+            </ul>
+            <p>
+                sind ausschließlich unverbindliche Hinweise und stellen keine Rechtsberatung, Steuerberatung, Finanzberatung oder sonstige verbindliche Beratung dar.
+            </p>
+            <p>
+                Die Scam-Erkennung ist eine rein technische Einschätzung ohne Gewähr. Sie ersetzt nicht die eigene Prüfung. Im Zweifel wende dich an die zuständige Behörde, den vermeintlichen Absender (über eine eigenständig recherchierte Adresse) oder eine Verbraucherzentrale.
+            </p>
+            <p>
+                Für Schäden, die durch Nutzung oder Nicht-Nutzung der Analyseergebnisse entstehen, übernimmt der Anbieter keine Haftung, soweit gesetzlich zulässig.
+            </p>
+
+            <h2>9. Änderungen</h2>
+            <p>
+                Wir behalten uns vor, diese Datenschutzerklärung anzupassen, um sie an geänderte Rechtslagen oder Funktionen der App anzupassen. Die aktuelle Version ist jederzeit in der App einsehbar.
+            </p>
+
+            <div class="footer-note">
+                Stand: Mai 2026 · DocFlow App ·
+                <a href="#" onclick="switchLang('en'); return false;">English version</a>
+            </div>
+        </main>
+
+        <!-- ====================== ENGLISH ====================== -->
+        <main id="lang-en" class="hidden">
+            <h1>Privacy Policy</h1>
+            <p class="intro">
+                This policy describes which personal data DocFlow processes and which rights you have under GDPR. Last updated: May 2026.
+            </p>
+
+            <h2>1. Controller</h2>
+            <p>
+                The controller for the processing of personal data in this app is the provider (contact details in the Play Store listing's imprint). For privacy-related questions, please write to the e-mail address listed there.
+            </p>
+
+            <h2>2. What data is processed?</h2>
+            <p>DocFlow processes the following data that you enter or provide:</p>
+            <ul>
+                <li>Content of scanned documents (image or PDF) — stored locally on your device.</li>
+                <li>The text recognised by OCR — sent to our processor Claude (Anthropic) for AI analysis.</li>
+                <li>During scam check: additionally the original document image — also sent to Anthropic.</li>
+                <li>Anonymous usage data (e.g. app crashes) when Firebase Analytics is enabled.</li>
+                <li>Purchase information (credit purchases) is processed exclusively via Google Play Billing — DocFlow never receives any payment details.</li>
+            </ul>
+
+            <h2>3. Purposes and legal bases</h2>
+            <ul>
+                <li>Providing the service (AI analysis, scam detection): Art. 6(1)(b) GDPR (performance of contract).</li>
+                <li>Local storage of your analysis results: Art. 6(1)(b) GDPR.</li>
+                <li>Processing of in-app purchases: Art. 6(1)(b) GDPR.</li>
+                <li>Technical stability and error analysis: Art. 6(1)(f) GDPR (legitimate interest).</li>
+            </ul>
+
+            <h2>4. Processors and third-country transfers</h2>
+            <p>DocFlow uses the following processors:</p>
+            <ul>
+                <li>
+                    <strong>Anthropic PBC, USA</strong> — AI analysis of document texts and (during scam check) original images. Only the data necessary for analysis is transmitted. After analysis is complete, the data is not permanently stored by Anthropic.
+                </li>
+                <li>
+                    <strong>Google Ireland Ltd. / Google LLC, USA</strong> — Firebase Cloud Functions (hosting the AI interface, region europe-west1) and Google Play Billing.
+                </li>
+            </ul>
+            <p>
+                For transfers to the USA we rely on the EU Standard Contractual Clauses (Art. 46(2)(c) GDPR). Both providers are certified under the EU-US Data Privacy Framework.
+            </p>
+
+            <h2>5. Storage location and duration</h2>
+            <ul>
+                <li>Your scanned documents, analysis results, scam checks and credits are stored exclusively locally on your device (app sandbox). Other apps cannot access them.</li>
+                <li>When the app is uninstalled, all locally stored data is permanently deleted.</li>
+                <li>Cloud functions do not persistently store requests. Only short-lived logs (errors, timing) are kept for technical reasons and deleted after 30 days.</li>
+            </ul>
+
+            <h2>6. Your rights</h2>
+            <p>You have the right at any time to:</p>
+            <ul>
+                <li>Information (Art. 15 GDPR)</li>
+                <li>Rectification (Art. 16 GDPR)</li>
+                <li>Erasure (Art. 17 GDPR) — uninstalling the app removes all locally stored data</li>
+                <li>Restriction of processing (Art. 18 GDPR)</li>
+                <li>Data portability (Art. 20 GDPR)</li>
+                <li>Object (Art. 21 GDPR)</li>
+            </ul>
+            <p>You also have the right to lodge a complaint with a data protection supervisory authority (Art. 77 GDPR).</p>
+
+            <h2>7. Security</h2>
+            <p>
+                DocFlow uses exclusively TLS-encrypted connections (HTTPS) for transmitting data to cloud functions. Locally stored data resides in the app sandbox and is only accessible to DocFlow. Despite all precautions, 100% security of data transmission over the internet cannot be guaranteed.
+            </p>
+
+            <h2>8. Important notes on use</h2>
+            <p>DocFlow generates automated analyses using artificial intelligence. All output, including:</p>
+            <ul>
+                <li>Document analyses, summaries, deadlines and urgency ratings,</li>
+                <li>Scam/phishing warnings and probability scores,</li>
+                <li>Recommended actions and reply templates,</li>
+            </ul>
+            <p>
+                is non-binding guidance only and does not constitute legal advice, tax advice, financial advice or any other binding counsel.
+            </p>
+            <p>
+                The scam detection is a purely technical assessment without warranty. It does not replace your own verification. When in doubt, contact the relevant authority, the supposed sender (via an independently researched address) or a consumer protection agency.
+            </p>
+            <p>
+                The provider assumes no liability, to the extent legally permitted, for damages arising from the use or non-use of the analysis results.
+            </p>
+
+            <h2>9. Changes</h2>
+            <p>
+                We reserve the right to amend this privacy policy in order to reflect changes in the legal framework or app features. The current version is always available in the app.
+            </p>
+
+            <div class="footer-note">
+                Last updated: May 2026 · DocFlow App ·
+                <a href="#" onclick="switchLang('de'); return false;">Deutsche Version</a>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        // Browser-Sprache erkennen, sonst DE als Default
+        (function() {
+            try {
+                var lang = (navigator.language || 'de').toLowerCase();
+                if (lang.indexOf('en') === 0) {
+                    switchLang('en');
+                }
+            } catch (e) { /* ignore */ }
+        })();
+
+        function switchLang(lang) {
+            document.getElementById('lang-de').classList.toggle('hidden', lang !== 'de');
+            document.getElementById('lang-en').classList.toggle('hidden', lang !== 'en');
+            document.getElementById('btn-de').classList.toggle('active', lang === 'de');
+            document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+            document.getElementById('btn-de').setAttribute('aria-selected', lang === 'de');
+            document.getElementById('btn-en').setAttribute('aria-selected', lang === 'en');
+            document.documentElement.lang = lang;
+            try { history.replaceState(null, '', '?lang=' + lang); } catch (e) {}
+        }
+
+        // URL-Parameter ?lang=en respektieren
+        (function() {
+            var match = window.location.search.match(/lang=(de|en)/);
+            if (match) switchLang(match[1]);
+        })();
+    </script>
+</body>
+</html>
